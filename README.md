@@ -6,6 +6,8 @@ in Euclidean 3-space has density greater than that of the familiar cannonball ar
 
 The project was completed August 10, 2014.
 
+<a href="https://hol-light.github.io/benchmark-results/"><img src="https://img.shields.io/badge/hol%20light%20benchmark-8A2BE2" alt="Proofs are continuously checked by HOL Light Benchmarks" /></a>
+
 ## Introduction
 
 The purpose of the flyspeck project was to produce a formal proof of the Kepler Conjecture. The name `flyspeck` comes from matching the pattern `/f.*p.*k/` against an English dictionary. FPK in turn is an acronym for "The Formal Proof of Kepler."  
